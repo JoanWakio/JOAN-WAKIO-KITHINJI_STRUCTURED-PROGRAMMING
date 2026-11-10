@@ -1,10 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
- void greet(){
+  greet(){
      printf("Hello welcome to the new simulated ATM system\n");}
 
-int user(void) {
+int user() {
     char correctuser[] = "JOAN";
     char givenuser[50];
     int attempts = 0;
